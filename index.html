@@ -17,31 +17,24 @@
       theme: {
         extend: {
           colors: {
-          ink: '#41464D',       // Abu-abu gelap
-          graphite: '#626A74',  // Abu-abu sedang gelap
-          steel: '#929AA4',     // Abu-abu sedang
-          silver: '#C1C6CC',    // Abu-abu perak
-          mist: '#E5E7EB',      // Abu-abu terang
-          cloud: '#F5F6F7',     // Abu-abu sangat terang
-          accent: '#68717C',    // Abu-abu aksen
-          ember: '#626A74',
-          'ember-light': '#929AA4'
+            ink: '#41464D',       // Abu-abu gelap
+            graphite: '#626A74',  // Abu-abu sedang gelap
+            steel: '#929AA4',     // Abu-abu sedang
+            silver: '#C1C6CC',    // Abu-abu perak
+            mist: '#E5E7EB',      // Abu-abu terang
+            cloud: '#F5F6F7'      // Abu-abu sangat terang
           },
           fontFamily: {
             heading: ['Poppins', 'sans-serif'],
-            sans: ['Inter', 'sans-serif'],
-          },
-        },
-      },
+            sans: ['Inter', 'sans-serif']
+          }
+        }
+      }
     }
   </script>
   <style>
-    #home .hero-name,
-    #home .hero-subtitle,
-    #home .hero-greeting {
-      color: #41464D !important;
-      text-shadow: 0 1px 2px rgba(255, 255, 255, 0.8);
-    }
+    #home { text-shadow: 0 1px 2px rgba(255, 255, 255, 0.8); }
+    #home a { text-shadow: none; }
   </style>
 </head>
 
@@ -53,21 +46,19 @@
       <div class="flex items-center justify-between h-16">
 
         <!-- Logo -->
-        <a href="#home" class="font-heading text-2xl font-extrabold text-ink">
-          FatmaRanisha
-        </a>
+        <a href="#home" class="font-heading text-2xl font-extrabold text-ink">FatmaRanisha</a>
 
         <!-- Menu desktop -->
-        <div class="hidden md:flex items-center gap-8 font-medium">
-          <a href="#home" class="text-steel hover:text-ember border-b-2 border-ember pb-1 transition">Home</a>
-          <a href="#tentang" class="text-steel hover:text-ember border-b-2 border-transparent hover:border-ember pb-1 transition">Tentang</a>
-          <a href="#proyek" class="text-steel hover:text-ember border-b-2 border-transparent hover:border-ember pb-1 transition">Proyek</a>
-          <a href="#kontak" class="text-steel hover:text-ember border-b-2 border-transparent hover:border-ember pb-1 transition">Kontak</a>
+        <div id="desktop-menu" class="hidden md:flex items-center gap-8 font-medium">
+          <a href="#home" class="text-steel hover:text-graphite border-b-2 border-graphite hover:border-graphite pb-1 transition">Home</a>
+          <a href="#tentang" class="text-steel hover:text-graphite border-b-2 border-transparent hover:border-graphite pb-1 transition">Tentang</a>
+          <a href="#proyek" class="text-steel hover:text-graphite border-b-2 border-transparent hover:border-graphite pb-1 transition">Proyek</a>
+          <a href="#kontak" class="text-steel hover:text-graphite border-b-2 border-transparent hover:border-graphite pb-1 transition">Kontak</a>
         </div>
 
         <!-- Tombol hamburger (mobile) -->
-        <button id="menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false"
-                class="md:hidden p-2 rounded-lg text-steel hover:bg-mist focus:outline-none focus:ring-2 focus:ring-ember active:bg-silver/40">
+        <button id="menu-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-menu"
+                class="md:hidden p-2 rounded-lg text-steel hover:bg-mist focus:outline-none focus:ring-2 focus:ring-graphite active:bg-silver/40">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
           </svg>
@@ -76,27 +67,25 @@
 
       <!-- Menu mobile -->
       <div id="mobile-menu" class="hidden md:hidden pb-4 font-medium">
-        <a href="#home" class="block py-2 text-steel hover:text-ember">Home</a>
-        <a href="#tentang" class="block py-2 text-steel hover:text-ember">Tentang</a>
-        <a href="#proyek" class="block py-2 text-steel hover:text-ember">Proyek</a>
-        <a href="#kontak" class="block py-2 text-steel hover:text-ember">Kontak</a>
+        <a href="#home" class="block py-2 text-steel hover:text-graphite">Home</a>
+        <a href="#tentang" class="block py-2 text-steel hover:text-graphite">Tentang</a>
+        <a href="#proyek" class="block py-2 text-steel hover:text-graphite">Proyek</a>
+        <a href="#kontak" class="block py-2 text-steel hover:text-graphite">Kontak</a>
       </div>
     </div>
   </nav>
 
   <!-- ===== HERO ===== -->
-  <section id="home" class="relative text-ink bg-cover bg-center"
+  <section id="home" class="scroll-mt-16 relative text-ink bg-mist bg-cover bg-center"
            style="background-image: linear-gradient(rgba(220, 223, 228, 0.65), rgba(220, 223, 228, 0.65)), url('enha.jpeg');">
     <div class="container mx-auto px-4 py-20 md:py-32">
       <div class="flex flex-col-reverse md:flex-row items-center gap-12">
 
         <!-- Teks hero -->
         <div class="flex-1 text-center md:text-left">
-          <p class="hero-greeting font-medium mb-3">Halo, saya</p>
-          <h1 class="hero-name font-heading font-extrabold text-4xl md:text-5xl lg:text-6xl leading-tight mb-4">
-            Fatma Ranisha
-          </h1>
-          <p class="hero-subtitle text-lg md:text-xl mb-8">Mahasiswa Sistem Informasi | Semester 3</p>
+          <p class="font-medium mb-3">Halo, saya</p>
+          <h1 class="font-heading font-extrabold text-4xl md:text-5xl lg:text-6xl leading-tight mb-4">Fatma Ranisha</h1>
+          <p class="text-lg md:text-xl mb-8">Mahasiswa Sistem Informasi | Semester 3</p>
 
           <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
             <a href="#proyek"
@@ -104,34 +93,37 @@
               Lihat Proyek
             </a>
             <a href="#kontak"
-               class="border-2 border-ink text-ink px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-ink focus:outline-none focus:ring-4 focus:ring-ink/30 active:scale-95 transition">
+               class="border-2 border-ink text-ink px-8 py-3 rounded-lg font-semibold hover:bg-white focus:outline-none focus:ring-4 focus:ring-ink/30 active:scale-95 transition">
               Hubungi Saya
             </a>
           </div>
         </div>
 
-        <!-- Foto Profil -->
-<div class="flex-1 flex justify-center">
-  <div class="p-1.5 rounded-full bg-gradient-to-tr from-silver via-white to-ember shadow-2xl shadow-ember/30">
-    <img src="foto_fatma.jpeg"
-         class="w-70 h-80 md:w-72 md:h-72 rounded-full object-cover">
-  </div>
-</div>
+        <!-- Foto profil (inisial tampil jika foto gagal dimuat) -->
+        <div class="flex-1 flex justify-center">
+          <div class="p-1.5 rounded-full bg-gradient-to-tr from-silver via-white to-graphite shadow-2xl shadow-graphite/30">
+            <div class="relative w-72 h-72 rounded-full overflow-hidden bg-silver flex items-center justify-center">
+              <span class="font-heading font-bold text-6xl text-ink">FR</span>
+              <img src="foto_fatma.jpeg" alt="Foto Fatma Ranisha" onerror="this.remove()"
+                   class="absolute inset-0 w-full h-full object-cover">
+            </div>
+          </div>
+        </div>
 
       </div>
     </div>
   </section>
 
   <!-- ===== ABOUT ===== -->
-  <section id="tentang" class="bg-gradient-to-b from-white to-mist py-16 md:py-24">
+  <section id="tentang" class="scroll-mt-16 bg-gradient-to-b from-white to-mist py-16 md:py-24">
     <div class="container mx-auto px-4">
       <div class="grid md:grid-cols-2 gap-12 items-start">
 
         <!-- Bio -->
         <div>
           <h2 class="font-heading font-bold text-3xl md:text-4xl text-ink mb-2">Tentang Saya</h2>
-          <div class="w-16 h-1 rounded bg-gradient-to-r from-steel to-ember mb-6"></div>
-          <div class="space-y-4 text-steel leading-relaxed">
+          <div class="w-16 h-1 rounded bg-gradient-to-r from-steel to-graphite mb-6"></div>
+          <div class="space-y-4 text-graphite leading-relaxed">
             <p>Halo! Saya Fatma Ranisha, mahasiswa semester 3 Program Studi Sistem Informasi. Saya memiliki ketertarikan pada dunia teknologi, khususnya pengembangan website, pengelolaan database, dan perancangan sistem informasi.</p>
             <p>Saat ini saya fokus belajar front-end: HTML, CSS, JavaScript, dan Tailwind CSS. Saya senang mencoba komponen baru dan merapikan tampilan sampai terasa pas di layar apa pun.</p>
             <p>Bagi saya, setiap pengalaman merupakan kesempatan untuk belajar, mencoba hal baru, dan mengembangkan diri menjadi lebih baik.</p>
@@ -142,14 +134,14 @@
         <div>
           <h3 class="font-heading font-bold text-2xl text-ink mb-6">Skills</h3>
           <div class="flex flex-wrap gap-3">
-            <span class="bg-white border border-silver text-graphite px-4 py-2 rounded-full font-medium hover:bg-ember hover:border-ember hover:text-white hover:scale-105 transition cursor-default">HTML</span>
-            <span class="bg-white border border-silver text-graphite px-4 py-2 rounded-full font-medium hover:bg-ember hover:border-ember hover:text-white hover:scale-105 transition cursor-default">CSS</span>
-            <span class="bg-white border border-silver text-graphite px-4 py-2 rounded-full font-medium hover:bg-ember hover:border-ember hover:text-white hover:scale-105 transition cursor-default">JavaScript</span>
-            <span class="bg-white border border-silver text-graphite px-4 py-2 rounded-full font-medium hover:bg-ember hover:border-ember hover:text-white hover:scale-105 transition cursor-default">Tailwind</span>
-            <span class="bg-white border border-silver text-graphite px-4 py-2 rounded-full font-medium hover:bg-ember hover:border-ember hover:text-white hover:scale-105 transition cursor-default">Git</span>
-            <span class="bg-white border border-silver text-graphite px-4 py-2 rounded-full font-medium hover:bg-ember hover:border-ember hover:text-white hover:scale-105 transition cursor-default">Figma</span>
-            <span class="bg-white border border-silver text-graphite px-4 py-2 rounded-full font-medium hover:bg-ember hover:border-ember hover:text-white hover:scale-105 transition cursor-default">Laravel</span>
-            <span class="bg-white border border-silver text-graphite px-4 py-2 rounded-full font-medium hover:bg-ember hover:border-ember hover:text-white hover:scale-105 transition cursor-default">MySQL</span>
+            <span class="bg-white border border-silver text-graphite px-4 py-2 rounded-full font-medium hover:bg-graphite hover:border-graphite hover:text-white hover:scale-105 transition cursor-default">HTML</span>
+            <span class="bg-white border border-silver text-graphite px-4 py-2 rounded-full font-medium hover:bg-graphite hover:border-graphite hover:text-white hover:scale-105 transition cursor-default">CSS</span>
+            <span class="bg-white border border-silver text-graphite px-4 py-2 rounded-full font-medium hover:bg-graphite hover:border-graphite hover:text-white hover:scale-105 transition cursor-default">JavaScript</span>
+            <span class="bg-white border border-silver text-graphite px-4 py-2 rounded-full font-medium hover:bg-graphite hover:border-graphite hover:text-white hover:scale-105 transition cursor-default">Tailwind</span>
+            <span class="bg-white border border-silver text-graphite px-4 py-2 rounded-full font-medium hover:bg-graphite hover:border-graphite hover:text-white hover:scale-105 transition cursor-default">Git</span>
+            <span class="bg-white border border-silver text-graphite px-4 py-2 rounded-full font-medium hover:bg-graphite hover:border-graphite hover:text-white hover:scale-105 transition cursor-default">Figma</span>
+            <span class="bg-white border border-silver text-graphite px-4 py-2 rounded-full font-medium hover:bg-graphite hover:border-graphite hover:text-white hover:scale-105 transition cursor-default">Laravel</span>
+            <span class="bg-white border border-silver text-graphite px-4 py-2 rounded-full font-medium hover:bg-graphite hover:border-graphite hover:text-white hover:scale-105 transition cursor-default">MySQL</span>
           </div>
         </div>
 
@@ -158,42 +150,51 @@
   </section>
 
   <!-- ===== PROJECTS ===== -->
-  <section id="proyek" class="bg-gradient-to-b from-graphite to-ink py-16 md:py-24">
+  <section id="proyek" class="scroll-mt-16 bg-gradient-to-b from-graphite to-ink py-16 md:py-24">
     <div class="container mx-auto px-4">
       <div class="mb-12 text-center md:text-left">
         <h2 class="font-heading font-bold text-3xl md:text-4xl text-white mb-2">Proyek Saya</h2>
-        <div class="w-16 h-1 rounded bg-gradient-to-r from-silver to-ember mx-auto md:mx-0"></div>
+        <div class="w-16 h-1 rounded bg-gradient-to-r from-silver to-steel mx-auto md:mx-0"></div>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
 
         <!-- Proyek 1 -->
-        <article class="group bg-steel/40 rounded-2xl overflow-hidden border border-white/10 hover:-translate-y-2 hover:border-ember hover:shadow-xl hover:shadow-ember/20 transition duration-300">
-          <img src="Kartu.jpeg" alt="Aplikasi kantin" class="block w-full h-44 object-cover">
+        <article class="bg-steel/40 rounded-2xl overflow-hidden border border-white/10 hover:-translate-y-2 hover:border-silver hover:shadow-xl transition duration-300">
+          <div class="relative h-44 bg-silver flex items-center justify-center text-ink font-medium">
+            <span>Gambar Proyek</span>
+            <img src="Kartu.jpeg" alt="Aplikasi Kantin" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover">
+          </div>
           <div class="p-6">
             <h3 class="font-heading font-semibold text-xl text-white mb-2">Aplikasi Kantin</h3>
-            <p class="text-silver mb-6 leading-relaxed">Aplikasi pemesanan makanan kantin kampus dengan daftar menu dan status pesanan.</p>
-            <a href="#" class="inline-block bg-ember text-white px-5 py-2 rounded-lg font-medium hover:bg-ember-light focus:outline-none focus:ring-4 focus:ring-ember/40 active:scale-95 transition">Lihat Detail</a>
+            <p class="text-mist mb-6 leading-relaxed">Aplikasi pemesanan makanan kantin kampus dengan daftar menu dan status pesanan.</p>
+            <a href="#" class="inline-block bg-graphite text-white px-5 py-2 rounded-lg font-medium hover:bg-steel focus:outline-none focus:ring-4 focus:ring-silver/50 active:scale-95 transition">Lihat Detail</a>
           </div>
         </article>
 
         <!-- Proyek 2 -->
-        <article class="group bg-steel/40 rounded-2xl overflow-hidden border border-white/10 hover:-translate-y-2 hover:border-ember hover:shadow-xl hover:shadow-ember/20 transition duration-300">
-          <img src="kartu.jpeg" alt="Sistem HRM" class="block w-full h-44 object-cover">
+        <article class="bg-steel/40 rounded-2xl overflow-hidden border border-white/10 hover:-translate-y-2 hover:border-silver hover:shadow-xl transition duration-300">
+          <div class="relative h-44 bg-silver flex items-center justify-center text-ink font-medium">
+            <span>Gambar Proyek</span>
+            <img src="kartu.jpeg" alt="Sistem HRM" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover">
+          </div>
           <div class="p-6">
             <h3 class="font-heading font-semibold text-xl text-white mb-2">Sistem HRM</h3>
-            <p class="text-silver mb-6 leading-relaxed">Sistem data karyawan dan jadwal shift berbasis Laravel dan MySQL.</p>
-            <a href="#" class="inline-block bg-ember text-white px-5 py-2 rounded-lg font-medium hover:bg-ember-light focus:outline-none focus:ring-4 focus:ring-ember/40 active:scale-95 transition">Lihat Detail</a>
+            <p class="text-mist mb-6 leading-relaxed">Sistem data karyawan dan jadwal shift berbasis Laravel dan MySQL.</p>
+            <a href="#" class="inline-block bg-graphite text-white px-5 py-2 rounded-lg font-medium hover:bg-steel focus:outline-none focus:ring-4 focus:ring-silver/50 active:scale-95 transition">Lihat Detail</a>
           </div>
         </article>
 
         <!-- Proyek 3 -->
-        <article class="group bg-steel/40 rounded-2xl overflow-hidden border border-white/10 hover:-translate-y-2 hover:border-ember hover:shadow-xl hover:shadow-ember/20 transition duration-300">
-          <img src="kartu.jpeg" alt="Landing Page Tailwind" class="block w-full h-44 object-cover">
+        <article class="bg-steel/40 rounded-2xl overflow-hidden border border-white/10 hover:-translate-y-2 hover:border-silver hover:shadow-xl transition duration-300">
+          <div class="relative h-44 bg-silver flex items-center justify-center text-ink font-medium">
+            <span>Gambar Proyek</span>
+            <img src="kartu.jpeg" alt="Landing Page Tailwind" onerror="this.remove()" class="absolute inset-0 w-full h-full object-cover">
+          </div>
           <div class="p-6">
             <h3 class="font-heading font-semibold text-xl text-white mb-2">Landing Page Tailwind</h3>
-            <p class="text-silver mb-6 leading-relaxed">Halaman landing responsif yang dibangun dengan utility classes Tailwind CSS.</p>
-            <a href="#" class="inline-block bg-ember text-white px-5 py-2 rounded-lg font-medium hover:bg-ember-light focus:outline-none focus:ring-4 focus:ring-ember/40 active:scale-95 transition">Lihat Detail</a>
+            <p class="text-mist mb-6 leading-relaxed">Halaman landing responsif yang dibangun dengan utility classes Tailwind CSS.</p>
+            <a href="#" class="inline-block bg-graphite text-white px-5 py-2 rounded-lg font-medium hover:bg-steel focus:outline-none focus:ring-4 focus:ring-silver/50 active:scale-95 transition">Lihat Detail</a>
           </div>
         </article>
 
@@ -202,7 +203,7 @@
   </section>
 
   <!-- ===== FOOTER ===== -->
-  <footer id="kontak" class="bg-ink text-silver border-t border-white/10">
+  <footer id="kontak" class="scroll-mt-16 bg-ink text-silver border-t border-white/10">
     <div class="container mx-auto px-4 py-12">
       <div class="grid md:grid-cols-3 gap-10">
 
@@ -220,10 +221,10 @@
         <div>
           <h4 class="font-heading font-semibold text-white text-lg mb-4">Navigasi</h4>
           <ul class="space-y-2">
-            <li><a href="#home" class="hover:text-ember transition">Home</a></li>
-            <li><a href="#tentang" class="hover:text-ember transition">Tentang</a></li>
-            <li><a href="#proyek" class="hover:text-ember transition">Proyek</a></li>
-            <li><a href="#kontak" class="hover:text-ember transition">Kontak</a></li>
+            <li><a href="#home" class="hover:text-white transition">Home</a></li>
+            <li><a href="#tentang" class="hover:text-white transition">Tentang</a></li>
+            <li><a href="#proyek" class="hover:text-white transition">Proyek</a></li>
+            <li><a href="#kontak" class="hover:text-white transition">Kontak</a></li>
           </ul>
         </div>
 
@@ -231,7 +232,10 @@
         <div>
           <h4 class="font-heading font-semibold text-white text-lg mb-4">Media Sosial</h4>
           <div class="flex gap-3">
-            <a href="#" aria-label="Instagram" class="w-11 h-11 rounded-full bg-graphite flex items-center justify-center font-semibold text-white hover:bg-ember focus:outline-none focus:ring-4 focus:ring-ember/40 active:scale-95 transition">IG</a>
+            <a href="#" aria-label="Instagram" class="w-11 h-11 rounded-full bg-graphite flex items-center justify-center font-semibold text-white hover:bg-steel focus:outline-none focus:ring-4 focus:ring-silver/50 active:scale-95 transition">IG</a>
+            <a href="#" aria-label="LinkedIn" class="w-11 h-11 rounded-full bg-graphite flex items-center justify-center font-semibold text-white hover:bg-steel focus:outline-none focus:ring-4 focus:ring-silver/50 active:scale-95 transition">IN</a>
+            <a href="#" aria-label="GitHub" class="w-11 h-11 rounded-full bg-graphite flex items-center justify-center font-semibold text-white hover:bg-steel focus:outline-none focus:ring-4 focus:ring-silver/50 active:scale-95 transition">GH</a>
+          </div>
         </div>
 
       </div>
@@ -242,17 +246,38 @@
     </div>
   </footer>
 
-  <!-- Script toggle menu mobile -->
+  <!-- ===== SCRIPT ===== -->
   <script>
+    // Toggle menu mobile
     const toggle = document.getElementById('menu-toggle');
     const menu = document.getElementById('mobile-menu');
+
     toggle.addEventListener('click', () => {
-      const open = menu.classList.toggle('hidden') === false;
-      toggle.setAttribute('aria-expanded', open);
+      const open = !menu.classList.toggle('hidden');
+      toggle.setAttribute('aria-expanded', String(open));
     });
-    menu.querySelectorAll('a').forEach(a =>
-      a.addEventListener('click', () => menu.classList.add('hidden'))
-    );
+
+    menu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        menu.classList.add('hidden');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Garis bawah menu desktop mengikuti bagian yang diklik
+    const links = document.querySelectorAll('#desktop-menu a');
+
+    function tandaiMenu() {
+      const hash = location.hash || '#home';
+      links.forEach(a => {
+        const aktif = a.getAttribute('href') === hash;
+        a.classList.toggle('border-graphite', aktif);
+        a.classList.toggle('border-transparent', !aktif);
+      });
+    }
+
+    window.addEventListener('hashchange', tandaiMenu);
+    tandaiMenu();
   </script>
 </body>
 </html>
